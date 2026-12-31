@@ -1,0 +1,6 @@
+{
+  "name": "Smart ATM AI Security System",
+  "description": "AI-Powered Smart ATM Security and Fraud Prevention System with Real-Time Customer Alerts, Pre-PIN Face & Liveness Verification, and Bank Admin Monitoring.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
